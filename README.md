@@ -1,5 +1,13 @@
 # Fudagit
 
+<!-- tech-stack:start (auto-generated) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white" alt="SolidJS">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
+<!-- tech-stack:end -->
+
 百人一首風の UI で Git コマンドを学べる SolidJS 製のカルタゲームです。  
 読み札の説明文が、音声読み上げの代わりに少しずつ浮かび上がる演出を中核体験にしています。
 
