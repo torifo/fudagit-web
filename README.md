@@ -154,3 +154,9 @@ agent-browser close
 ## Specification
 
 詳細仕様は [spec.md](spec.md) を参照してください。
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
