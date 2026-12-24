@@ -106,50 +106,16 @@ npm run format:check
 `main` ブランチへ push すると GitHub Actions が以下を実行します。
 
 1. `npm ci`
-2. `npm run format:check`
-3. `npm run lint`
-4. `npm run build`
-5. `dist/` を `gh-pages` ブランチへ deploy
+2. `npm run build`
+3. `dist/` を `gh-pages` ブランチへ deploy
+
+`npm run format:check` と `npm run lint` は、デプロイとは別の [ci.yml](.github/workflows/ci.yml) が push と pull request のたびに確かめます。
 
 GitHub Pages 設定:
 
 - Source: `Deploy from a branch`
 - Branch: `gh-pages`
 - Folder: `/ (root)`
-
-## agent-browser
-
-`agent-browser` を使うと、Codex から CLI ベースでブラウザを操作して画面確認できます。
-
-インストール:
-
-```bash
-npm install -g agent-browser
-agent-browser install
-```
-
-基本例:
-
-```bash
-agent-browser open https://torifo.github.io/fudagit-web/
-agent-browser snapshot
-agent-browser screenshot page.png
-agent-browser close
-```
-
-ローカル確認例:
-
-```bash
-agent-browser open http://localhost:5173/fudagit-web/
-agent-browser snapshot -i
-agent-browser close
-```
-
-補足:
-
-- `agent-browser` は Playwright ベースです
-- 初回は `agent-browser install` で Chromium が必要です
-- Codex でスキルとして使う場合は、対応 skill をインストールしてから Codex を再起動すると認識しやすくなります
 
 ## Specification
 
